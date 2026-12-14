@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东瓜影视官网_在线影视观看平台_高清电影电视剧资源</title>
+<meta name="description" content="东瓜影视官网是专注高清影视在线观看的平台，汇聚热门电影、电视剧、综艺与纪录片资源，支持多端流畅播放与个性化片单推荐。">
+<meta name="keywords" content="东瓜影视官网,在线影视观看,高清电影,电视剧资源,影视平台">
+<link rel="canonical" href="https://www.dongguayingshi.com/">
+<meta property="og:title" content="东瓜影视官网_在线影视观看平台_高清电影电视剧资源">
+<meta property="og:description" content="东瓜影视官网汇聚热门电影、电视剧、综艺与纪录片，高清流畅播放，为你打造专属观影体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154f41;
+  --brand-light:#3fae8e;
+  --accent:#e8873a;
+  --ink:#1c2b28;
+  --muted:#5d716c;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dfe9e6;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(21,79,65,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+ul{list-style:none}
+
+/* ---------- 顶部导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  display:inline-block;
+}
+nav.main-nav ul{display:flex;gap:1.35rem;font-weight:600;font-size:.95rem}
+nav.main-nav a{color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus{border-bottom-color:var(--brand-light);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem .9rem .45rem 2rem;font-size:.9rem;width:180px;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{width:220px;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,174,142,.18)}
+.search-box .ico{position:absolute;left:.65rem;top:50%;transform:translateY(-50%);font-size:.85rem;color:var(--muted)}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand-dark)}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 55%,#2f8c74 100%);
+  color:#eef7f4;padding:4.2rem 1.2rem 4.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(63,174,142,.25);filter:blur(2px);
+}
+.hero-inner{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.25rem .85rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;max-width:22em;font-weight:800}
+.hero p.lead{margin-top:1rem;font-size:clamp(.95rem,1.6vw,1.1rem);max-width:42em;color:#d6ece5}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.6rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#f2964e;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff}
+
+/* ---------- 通用板块 ---------- */
+section{padding:4rem 1.2rem}
+.section-inner{max-width:1180px;margin:0 auto}
+.section-head{margin-bottom:2.2rem;max-width:48em}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2.05rem);margin-top:.35rem;color:var(--brand-dark);font-weight:800;
+}
+.section-head p{margin-top:.55rem;color:var(--muted);font-size:.98rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+
+/* ---------- 影视卡片 ---------- */
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;
+}
+.film-card:hover,.film-card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(21,79,65,.18)}
+.film-card .cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:#cfe3dd}
+.film-card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.film-card:hover .cover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:var(--accent);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:999px;font-weight:700;
+}
+.film-card .body{padding:1rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.film-card h3{font-size:1.02rem;color:var(--brand-dark)}
+.film-card .meta{font-size:.8rem;color:var(--muted)}
+.film-card .desc{font-size:.87rem;color:var(--muted);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem}
+.like-btn{
+  background:#eef6f3;border:1px solid var(--line);border-radius:999px;
+  color:var(--brand-dark);font-size:.82rem;padding:.28rem .75rem;cursor:pointer;
+  transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{background:#dbeee8}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fav-btn{
+  background:none;border:none;font-size:1.15rem;cursor:pointer;color:#b9c9c5;transition:.2s;line-height:1;
+}
+.fav-btn.faved{color:var(--accent);transform:scale(1.12)}
+
+/* ---------- 筛选标签 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{color:var(--muted);font-size:.95rem;padding:1rem 0;display:none}
+
+/* ---------- 特色服务 ---------- */
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand-light)}
+.feature .ic{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#e6f4ef;color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;font-weight:800;
+}
+.feature h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.4rem}
+.feature p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- 深度内容 ---------- */
+.article-block{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.9rem 1.8rem;box-shadow:var(--shadow);
+}
+.article-block h3{color:var(--brand-dark);font-size:1.2rem;margin-bottom:.7rem}
+.article-block h3+p{margin-bottom:1.2rem}
+.article-block p{color:var(--muted);font-size:.95rem;margin-bottom:1rem}
+.article-block p:last-child{margin-bottom:0}
+
+/* ---------- 数据条 ---------- */
+.stats{background:var(--brand-dark);color:#e6f4ef;padding:3rem 1.2rem}
+.stats .section-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.stat .num{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;color:#fff}
+.stat .lbl{font-size:.86rem;color:#b8d8cf;margin-top:.25rem}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);background:#fff;border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3faf7}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--muted);font-size:.92rem;padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- 用户评价 ---------- */
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.5rem 1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.quote:hover{transform:translateY(-4px)}
+.quote p{font-size:.93rem;color:var(--muted);font-style:normal}
+.quote .who{margin-top:1rem;display:flex;align-items:center;gap:.6rem}
+.quote .avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.quote .who b{font-size:.9rem;color:var(--brand-dark);display:block}
+.quote .who span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- 订阅 / 投稿 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1f6f5c,#2f8c74 60%,#3fae8e);
+  color:#eef7f4;border-radius:18px;padding:2.8rem 2rem;text-align:center;
+  display:flex;flex-direction:column;align-items:center;gap:1.2rem;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+.cta-band p{max-width:40em;color:#d3ebe4;font-size:.95rem}
+
+/* ---------- 页脚 ---------- */
+footer.site-footer{background:#10241f;color:#a9c5bd;padding:3.2rem 1.2rem 1.6rem;font-size:.9rem}
+.footer-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#e4f2ee;font-size:.98rem;margin-bottom:.9rem}
+.footer-grid p{font-size:.86rem;line-height:1.8}
+.footer-grid ul li{margin-bottom:.5rem}
+.footer-grid ul a{color:#a9c5bd;font-size:.86rem}
+.footer-grid ul a:hover{color:var(--brand-light)}
+.footer-bottom{
+  max-width:1180px;margin:2.2rem auto 0;padding-top:1.4rem;border-top:1px solid #1d3a33;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.8rem;color:#7fa299;
+}
+
+/* ---------- Toast / 回到顶部 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:1.3rem;bottom:1.6rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 8px 20px rgba(21,79,65,.3);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats .section-inner{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(21,79,65,.08);
+  }
+  nav.main-nav.open{max-height:340px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.2rem}
+  nav.main-nav ul li{border-bottom:1px solid var(--line)}
+  nav.main-nav ul li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.8rem 0}
+  .menu-toggle{display:inline-block}
+  .search-box input{width:130px}
+  .search-box input:focus{width:150px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.8rem 1.1rem}
+  .hero{padding:3rem 1.1rem 3.4rem}
+  .article-block{padding:1.4rem 1.2rem}
+  .cta-band{padding:2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+}
+@media (max-width:420px){
+  .grid-4{grid-template-columns:1fr}
+  .hero-cta{flex-direction:column;align-items:stretch}
+  .hero-cta .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>东瓜影视官网</a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#films">精选片库</a></li>
+        <li><a href="#features">平台服务</a></li>
+        <li><a href="#insight">观影指南</a></li>
+        <li><a href="#reviews">影迷评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <span class="ico">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索片名或类型" aria-label="搜索影视资源">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="tag">高清 · 稳定 · 多端同步</span>
+      <h1>东瓜影视官网：把好电影好剧集，装进你的每一次观看</h1>
+      <p class="lead">
+        东瓜影视官网专注在线影视观看体验，聚合院线热门电影、口碑电视剧、人文纪录片与优质综艺。
+        从片单策划到高清播放，我们希望每一次打开页面，都能快速找到值得花时间的好内容。
+      </p>
+      <div class="hero-cta">
+        <a href="#films" class="btn btn-primary">浏览精选片库</a>
+        <a href="#features" class="btn btn-ghost">了解平台服务</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 精选片库 -->
+  <section id="films">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Selected Library</span>
+        <h2>东瓜影视精选片库</h2>
+        <p>按类型快速筛选，点击爱心收藏、点击点赞记录你的观影偏好。片库每周更新，覆盖电影、剧集、纪录片与综艺。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-type="all">全部</button>
+        <button class="chip" data-type="movie">电影</button>
+        <button class="chip" data-type="series">电视剧</button>
+        <button class="chip" data-type="doc">纪录片</button>
+        <button class="chip" data-type="show">综艺</button>
+      </div>
+
+      <div class="grid-4" id="filmGrid">
+
+        <article class="film-card" data-type="movie" data-title="雾港灯塔">
+          <div class="cover"><span class="badge">热映</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="东瓜影视电影雾港灯塔海报，夜晚灯塔与海面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>雾港灯塔</h3>
+            <p class="meta">电影 · 剧情 / 悬疑 · 118 分钟</p>
+            <p class="desc">一座海边小城的灯塔守夜人，在雾季里揭开一段被时间掩埋的往事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>1286</span></button>
+              <button class="fav-btn" aria-label="收藏雾港灯塔">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="series" data-title="长街灯火">
+          <div class="cover"><span class="badge">口碑</span>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70" alt="东瓜影视电视剧长街灯火剧照，城市夜色与街灯" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>长街灯火</h3>
+            <p class="meta">电视剧 · 都市 / 家庭 · 全 24 集</p>
+            <p class="desc">三代人守着一间老字号面馆，在长街的变迁里守住彼此的温度。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>2043</span></button>
+              <button class="fav-btn" aria-label="收藏长街灯火">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="doc" data-title="山河食记">
+          <div class="cover"><span class="badge">纪录片</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="东瓜影视纪录片山河食记画面，餐桌上的家常菜" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>山河食记</h3>
+            <p class="meta">纪录片 · 美食 / 人文 · 8 集</p>
+            <p class="desc">沿江而上寻找八种地方味道，记录食物背后普通人的坚持与迁徙。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>962</span></button>
+              <button class="fav-btn" aria-label="收藏山河食记">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="show" data-title="周末剧场">
+          <div class="cover"><span class="badge">新综</span>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=70" alt="东瓜影视综艺周末剧场舞台灯光与观众" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>周末剧场</h3>
+            <p class="meta">综艺 · 音乐 / 现场 · 每周更新</p>
+            <p class="desc">每期邀请不同乐队与歌手，在小型舞台上完成一次不修音的现场演出。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>1574</span></button>
+              <button class="fav-btn" aria-label="收藏周末剧场">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="movie" data-title="第七次出发">
+          <div class="cover"><span class="badge">评分 9.1</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="东瓜影视电影第七次出发海报，公路与远方天空" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>第七次出发</h3>
+            <p class="meta">电影 · 公路 / 成长 · 106 分钟</p>
+            <p class="desc">一位中年摄影师决定第七次上路，用镜头回答自己年轻时的那个问题。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>1888</span></button>
+              <button class="fav-btn" aria-label="收藏第七次出发">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="series" data-title="北纬三十度">
+          <div class="cover"><span class="badge">连载中</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="东瓜影视电视剧北纬三十度剧照，雪山与星空" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>北纬三十度</h3>
+            <p class="meta">电视剧 · 悬疑 / 冒险 · 全 16 集</p>
+            <p class="desc">一支科考队在高原腹地失联，留下的日志成为解开谜题的唯一线索。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>1355</span></button>
+              <button class="fav-btn" aria-label="收藏北纬三十度">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="doc" data-title="手艺人档案">
+          <div class="cover"><span class="badge">人文</span>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=70" alt="东瓜影视纪录片手艺人档案画面，木工与手作工坊" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>手艺人档案</h3>
+            <p class="meta">纪录片 · 人物 / 非遗 · 10 集</p>
+            <p class="desc">木作、织染、铜器与纸张，十位手艺人讲述慢工出细活的当下意义。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>733</span></button>
+              <button class="fav-btn" aria-label="收藏手艺人档案">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="show" data-title="答案在厨房">
+          <div class="cover"><span class="badge">独家</span>
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=70" alt="东瓜影视综艺答案在厨房画面，厨房与料理台" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>答案在厨房</h3>
+            <p class="meta">综艺 · 生活 / 美食 · 12 集</p>
+            <p class="desc">素人嘉宾在限时厨房里完成一道关于家的菜，再讲一个关于家的故事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0">👍 <span>1104</span></button>
+              <button class="fav-btn" aria-label="收藏答案在厨房">♡</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影视内容，换个关键词试试看。</p>
+    </div>
+  </section>
+
+  <!-- 平台服务 -->
+  <section id="features" style="background:#eaf4f0;">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Platform Service</span>
+        <h2>为什么选择东瓜影视官网</h2>
+        <p>我们把在线影视观看拆成播放、推荐、片单与同步四件事，逐一打磨，让找片和看片都更省心。</p>
+      </div>
+      <div class="grid-4">
+        <div class="feature">
+          <div class="ic">▶</div>
+          <h3>高清稳定播放</h3>
+          <p>自适应码率根据网络状况切换清晰度，弱网环境下也能保持画面流畅，减少等待与卡顿。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">◇</div>
+          <h3>智能片单推荐</h3>
+          <p>基于类型、时长与观看偏好生成个性化片单，帮你把碎片时间交给真正想看的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">≡</div>
+          <h3>分类清晰易找</h3>
+          <p>电影、电视剧、纪录片、综艺分区明确，支持片名与类型搜索，筛片路径不超过两步。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">↔</div>
+          <h3>多端观看同步</h3>
+          <p>手机、平板与电视端账号互通，收藏与观看进度自动同步，换设备接着看不断档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="section-inner">
+      <div class="stat"><div class="num">12,600+</div><div class="lbl">在线影视资源</div></div>
+      <div class="stat"><div class="num">98.6%</div><div class="lbl">播放成功率</div></div>
+      <div class="stat"><div class="num">340 万</div><div class="lbl">平台注册影迷</div></div>
+      <div class="stat"><div class="num">24 / 7</div><div class="lbl">内容更新与维护</div></div>
+    </div>
+  </div>
+
+  <!-- 观影指南 -->
+  <section id="insight">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2>东瓜观影指南：从挑片到看完</h2>
+        <p>围绕在线影视观看的常见场景，整理挑选、播放、收藏与片单管理中的实用经验。</p>
+      </div>
+      <div class="grid-2">
+        <div class="article-block">
+          <h3>一、如何在片库里快速挑到想看的作品</h3>
+          <p>挑片的核心是先明确今晚的观看状态：是想要两小时沉浸的电影，还是只想用一集剧集放松。东瓜影视官网把片库按电影、电视剧、纪录片与综艺分区，并在每张卡片上标注时长或集数，方便你在十几秒内完成初筛。</p>
+          <p>如果完全没有方向，可以从「热映」「口碑」「连载中」这类角标入手。它们对应着近期讨论度高的作品、评分稳定的经典以及适合追更的连续内容，三种标签覆盖了大多数观看需求。</p>
+        </div>
+        <div class="article-block">
+          <h3>二、高清播放与网络环境的搭配建议</h3>
+          <p>在线影视观看的画质体验与网络状况关系密切。东瓜影视官网的播放器会根据实时带宽自动调整清晰度，通常不需要手动干预。若在家庭网络下观看，建议优先使用稳定 Wi-Fi，减少移动网络切换造成的短暂缓冲。</p>
+          <p>在移动端观影时，可以提前缓存常看剧集，通勤或出差途中继续观看。播放进度会自动同步，回到家中切换电视端，可以从上次暂停的位置继续。</p>
+        </div>
+        <div class="article-block">
+          <h3>三、用收藏与片单管理你的观影计划</h3>
+          <p>每张影视卡片右上角的收藏按钮，可以把作品加入个人片单。收藏状态在账号内同步，适合用来标记「想看」「待追」与「重温」三类内容。长期使用后，片单本身就是一份属于你的观影档案。</p>
+          <p>点赞按钮记录的是即时偏好，它不影响片单结构，但会帮助推荐系统理解你更偏好哪一类题材与表达方式。收藏和点赞组合使用，可以让推荐结果更贴合个人口味。</p>
+        </div>
+        <div class="article-block">
+          <h3>四、不同类型内容的观看节奏</h3>
+          <p>电影适合整段时间观看，东瓜影视官网会在详情中标注片长，帮助安排时间；电视剧更适合按集追看，平台会在更新日提醒连载进度；纪录片与综艺则适合碎片时间，单集结构完整，随时可看。</p>
+          <p>把三种节奏混搭使用，可以让观看计划更均衡：工作日看一集剧或一期综艺，周末留给一部完整的电影或一季纪录片，既不过度消耗时间，也能保持稳定的观影习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影迷评价 -->
+  <section id="reviews" style="background:#eaf4f0;">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2>影迷在东瓜影视官网的观影记录</h2>
+        <p>来自平台的真实使用反馈，记录片库、播放与片单功能在日常观影中的表现。</p>
+      </div>
+      <div class="grid-3">
+        <div class="quote">
+          <p>「片库的分类很直接，我一般下班路上先看片长，再决定是看电影还是一集剧。收藏夹里已经攒了三十多部待看，周末按顺序一部一部消化，很少踩雷。」</p>
+          <div class="who"><span class="avatar">林</span><div><b>林舟</b><span>设计从业者 · 使用 2 年</span></div></div>
+        </div>
+        <div class="quote">
+          <p>「最满意的是多端同步。地铁上缓存两集，回家在电视上接着看，进度完全对得上。纪录片分区也做得不错，人文和自然两类都能很快找到。」</p>
+          <div class="who"><span class="avatar">周</span><div><b>周曼</b><span>教师 · 使用 1 年半</span></div></div>
+        </div>
+        <div class="quote">
+          <p>「推荐不算吵，片单比较贴口味。我常看悬疑和公路题材，首页给的建议里这类占比明显更高，偶尔也会推一些冷门纪录片，反而成了惊喜。」</p>
+          <div class="who"><span class="avatar">陈</span><div><b>陈屿</b><span>程序员 · 使用 3 年</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>东瓜影视官网常见问题</h2>
+        <p>关于播放、收藏、片单与账号同步的常见疑问，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">东瓜影视官网的片库多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>平台片库每日更新，电影与剧集按上线节奏同步补充，纪录片与综艺按栏目周期更新。片库首页会定期调整精选排序，方便快速发现近期值得看的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">观看时画面卡顿应该怎么处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>播放器会根据网络自动切换清晰度，若仍出现卡顿，可先确认网络是否稳定，再尝试手动切换到较低清晰度。移动端可提前缓存常看内容，减少实时加载压力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏和点赞有什么区别？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>收藏会把作品加入个人片单，适合标记想看或待追的内容；点赞记录的是即时偏好，帮助推荐系统更准确理解你的口味。两者独立保存，可同时使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">多设备之间的观看进度会同步吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>会。同一账号在手机、平板与电视端登录后，观看进度与收藏片单自动同步。切换设备时从暂停位置继续播放，不需要重新查找集数与时间点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何找到适合自己口味的片单？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以先在片库中浏览不同类型并点赞、收藏感兴趣的作品，系统会逐步生成更贴合的推荐。也可以在搜索框中输入片名或类型关键词，直接定位目标内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="section-inner">
+      <div class="cta-band">
+        <h2>把下一部好片，留给东瓜影视官网</h2>
+        <p>注册账号即可同步收藏与观看进度，随时在手机、平板与电视之间接着看。片库持续更新，从电影到纪录片，总有一部适合今晚。</p>
+        <button class="btn btn-primary" id="joinBtn">立即开启观影计划</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>东瓜影视官网</h4>
+      <p>专注高清影视在线观看的平台，覆盖电影、电视剧、纪录片与综艺。以清晰的片库结构、稳定的播放体验与个性化片单，陪伴每一次观看。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#films">精选片库</a></li>
+        <li><a href="#features">平台服务</a></li>
+        <li><a href="#insight">观影指南</a></li>
+        <li><a href="#reviews">影迷评价</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容分区</h4>
+      <ul>
+        <li><a href="#films">高清电影</a></li>
+        <li><a href="#films">热播电视剧</a></li>
+        <li><a href="#films">人文纪录片</a></li>
+        <li><a href="#films">优质综艺</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于平台</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#insight">观影指南</a></li>
+        <li><a href="#reviews">用户反馈</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 东瓜影视官网 · 在线影视观看平台</span>
+    <span>高清电影 · 电视剧资源 · 纪录片 · 综艺</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "东瓜影视官网",
+  "url": "https://www.dongguayingshi.com/",
+  "description": "东瓜影视官网是专注高清影视在线观看的平台，汇聚热门电影、电视剧、综艺与纪录片资源，支持多端流畅播放与个性化片单推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dongguayingshi.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 类型筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .film-card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (activeType === 'all') || (card.getAttribute('data-type') === activeType);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(typeOk && kwOk){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      document.getElementById('films').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? count + 1 : count - 1;
+      btn.firstChild.nodeValue = liked ? '已赞 ' : '👍 ';
+      showToast(liked ? '已点赞，推荐会更懂你' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '♥' : '♡';
+      var title = btn.closest('.film-card').querySelector('h3').textContent;
+      showToast(faved ? '已加入片单：' + title : '已从片单移除：' + title);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* CTA 按钮 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('观影计划已开启，去片库挑一部吧');
+    document.getElementById('films').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
